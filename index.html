@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>QUIZ <span>MASTER</span></header>
+
+  <main>
+    <!-- Home screen -->
+    <section id="home" class="card">
+      <h1>Test Your Knowledge</h1>
+      <p>10 questions on computer basics. Are you ready?</p>
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quiz" class="card hide">
+      <p id="progress-text"></p>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <button id="next-btn" class="btn">Next Question</button>
+    </section>
+
+    <!-- Result screen -->
+    <section id="result" class="card hide">
+      <h1>Quiz Completed!</h1>
+      <div id="percentage"></div>
+      <h2 id="score"></h2>
+      <p id="message"></p>
+      <button id="restart-btn" class="btn">Restart Quiz</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
